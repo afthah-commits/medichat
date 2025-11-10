@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+openai
+chromadb
+python-dotenv
+pypdf
+tiktoken
+numpy
+scikit-learn
+
